@@ -8,9 +8,15 @@ Flujo: analizar → preguntar → investigar → planear → desarrollar → com
 
 ## Instalación
 
+Linux y macOS:
+
 ```sh
-git clone https://github.com/wDona/desarrollo-bugless ~/.claude/skills/desarrollo-bugless
+curl -fsSL https://raw.githubusercontent.com/wDona/desarrollo-bugless/main/install.sh | bash
 ```
+
+Instala `desarrollo-bugless`, la skill `multiagente` (reparte el trabajo entre varios agentes en paralelo) y su agente `multiagente-worker`. Para actualizar, ejecuta la misma línea. No sobrescribe lo que ya tengas.
+
+Requisitos: `git`, y `python3` y `jq` para `multiagente`.
 
 ## Uso
 
